@@ -1,0 +1,20 @@
+From 3eac0e901ff8866eae37b017eccf626b23cc7339 Mon Sep 17 00:00:00 2001
+From: bhawsardiksha7 <bhawsardiksha19@gmail.com>
+Date: Sat, 12 Dec 2026 10:56:14 +0530
+Subject: [PATCH] Add LICENSE file
+
+---
+ LICENSE | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 LICENSE
+
+diff --git a/LICENSE b/LICENSE
+new file mode 100644
+index 0000000..a41a1f2
+--- /dev/null
++++ b/LICENSE
+@@ -0,0 +1 @@
++This project is licensed under MIT.
+-- 
+2.47.1.windows.1
+
